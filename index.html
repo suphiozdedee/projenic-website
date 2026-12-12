@@ -38,21 +38,21 @@
     </div>
     <div class="grid">
       <article class="project">
-        <img src="assets/images/dhSns.jpg" alt="Yamaha Marine standı">
+        <div class="image-placeholder" role="img" aria-label="Yamaha Marine proje fotoğrafı henüz eklenmedi">Proje fotoğrafı henüz eklenmedi.</div>
         <div class="project-info">
           <h3>Yamaha Marine</h3>
           <p>Boat Show 2024 · İstanbul</p>
         </div>
       </article>
       <article class="project">
-        <img src="assets/images/HESnw.jpg" alt="Savunma teknolojileri standı">
+        <div class="image-placeholder" role="img" aria-label="Ulak Haberleşme proje fotoğrafı henüz eklenmedi">Proje fotoğrafı henüz eklenmedi.</div>
         <div class="project-info">
           <h3>Ulak Haberleşme</h3>
           <p>IDEF 2023 · TÜYAP</p>
         </div>
       </article>
       <article class="project">
-        <img src="assets/images/SuYqm.jpg" alt="Gıda deneyim standı">
+        <div class="image-placeholder" role="img" aria-label="Dardanel proje fotoğrafı henüz eklenmedi">Proje fotoğrafı henüz eklenmedi.</div>
         <div class="project-info">
           <h3>Dardanel</h3>
           <p>WorldFood 2024 · İstanbul</p>
@@ -80,8 +80,8 @@
       </div>
     </div>
     <div class="atelier">
-      <img src="assets/images/GV8Ch.jpg" alt="Projenic atölye">
-      <img src="assets/images/wBaB0.jpg" alt="Üretim süreci">
+      <div class="image-placeholder" role="img" aria-label="Projenic atölye fotoğrafı henüz eklenmedi">Atölye fotoğrafı henüz eklenmedi.</div>
+      <div class="image-placeholder" role="img" aria-label="Üretim süreci fotoğrafı henüz eklenmedi">Üretim fotoğrafı henüz eklenmedi.</div>
       <p class="atelier-note">Tasarım ve uygulamayı aynı ekip yürütüyoruz.</p>
     </div>
   </section>
@@ -90,12 +90,14 @@
     <div class="contact-content">
       <h2>Projenizi konuşalım.</h2>
       <p>Fuar adını, stand ölçüsünü veya aklınızdaki fikri yazın. En kısa sürede dönüş yapalım.</p>
-      <form>
-        <input type="text" placeholder="Ad Soyad" required>
-        <input type="tel" placeholder="Telefon / WhatsApp" required>
-        <input type="email" placeholder="E-posta">
-        <textarea placeholder="Proje notu (fuar, m², fikir...)" rows="4"></textarea>
-        <button type="submit" class="btn">Gönder</button>
+      <form id="contact-form">
+        <input name="name" type="text" placeholder="Ad Soyad" aria-label="Ad Soyad" autocomplete="name" required>
+        <input name="phone" type="tel" placeholder="Telefon / WhatsApp" aria-label="Telefon / WhatsApp" autocomplete="tel" required>
+        <input name="email" type="email" placeholder="E-posta" aria-label="E-posta" autocomplete="email">
+        <textarea name="notes" placeholder="Proje notu (fuar, m², fikir...)" aria-label="Proje notu" rows="4"></textarea>
+        <button type="submit" class="btn" disabled>WhatsApp’ta mesajı hazırla</button>
+        <p>Mesajınızı açılan WhatsApp ekranından gönderebilirsiniz.</p>
+        <noscript><p>Form için JavaScript gerekir. Aşağıdaki WhatsApp bağlantısından bize yazabilirsiniz.</p></noscript>
       </form>
       <div class="contact-info">
         <a href="https://wa.me/905512047851" class="whatsapp">WhatsApp ile yazın</a>
@@ -108,5 +110,6 @@
     <p>© 2026 Projenic Tasarım Mimarlık Ticaret Ltd. Şti.</p>
     <p>Fuar standı, showroom ve deneyim alanları.</p>
   </footer>
+  <script src="contact.js" defer></script>
 </body>
 </html>
